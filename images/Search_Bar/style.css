@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    height: 100px;
+    width: 100%;
+    background-color: rgb(128, 118, 118);
+    display: flex;
+    position: relative;
+    /* align-items: center; */
+    justify-content: center;
+    
+}
+
+input{
+    height: 50px;
+    width: 25%;
+    background-color: antiquewhite;
+    border: 2px solid gray;
+    border-radius: 10px;
+    position: absolute;
+    margin-top: 25px;
+    text-align: left;
+    font-size: 20px;
+    text-decoration: none;
+    
+}
+ul{
+    font-size: 30px;
+    flex-direction: column;
+    margin-left: 600px;
+
+}

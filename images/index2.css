@@ -1,0 +1,40 @@
+.container{
+    width: 300px;
+    height: 600px;
+    background-color: gray;
+    margin: 100px;
+    position: relative;
+}
+.box{
+    width: 100px;
+    height: 100px;
+}
+.red{
+    position: relative;
+    background-color: red;
+    top:100px;
+    left: 100px;
+   
+    
+}
+.green{
+    position:absolute;
+    background-color: green;
+    bottom: 0;
+    padding: 0;
+    z-index: 1;
+}
+.blue{
+    position: fixed;
+    background-color: blue;
+    top: 0;
+    left: 0;
+}
+.steaky{
+   background-color: purple;
+    position: sticky;
+    top: 50px;
+}
+.spacer{
+    height: 100vh;
+}

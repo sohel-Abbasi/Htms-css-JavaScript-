@@ -1,0 +1,157 @@
+/* 
+-------- External CSS styling ----------
+h2{
+    color: green;
+} */
+/* <!-- if we use id=""  then we use # tage out of css file
+ and id used for specific unique element--> */
+/* #myh2{
+    color: brown;
+} */
+
+/* <!-- if we use class="" then we use . out of css file
+and class is use for group of element  --> */
+/* .myh3{
+    color: white;
+    background-color: blueviolet;
+    text-align: center;
+} */
+
+/* *{
+    padding: 0;
+    margin: 0;
+} */
+/* .background{
+    width: 100%;
+    height: 100vh;
+    /* background-color: brown; */
+/* background-image: url('Untitled.png');
+    /* background-repeat: no-repeat; */
+/* background-repeat: repeat-x;
+    background-size: 100% 100%;
+    background-attachment: fixed;
+} */
+/* .background1{
+    width: 100%;
+    height: 100vh;
+    /* background-color: brown; */
+/* background-image: url('image1.png');
+    /* background-repeat: no-repeat; */
+/* background-repeat: repeat-x;
+    background-size: 100% 100%;
+    background-attachment: fixed;
+}     */
+
+/* #hello1{
+    font-family: 'Dancing Script', cursive;
+    font-variant: small-caps;
+    font-size: 5em;
+    font-style: italic;
+    font-weight: bold;
+    letter-spacing: 5px;
+    word-spacing: 3px;
+} */
+
+#hello2 {
+    font-family: 'Dancing Script', cursive;
+    font-variant: small-caps;
+    letter-spacing: 5px;
+    word-spacing: 8px;
+    /* direction: rtl; */
+    direction: ltr;
+    text-indent: 50px;
+}
+
+/* unvisited link */
+a:link {
+    color: red;
+}
+
+/* visited link */
+a:visited {
+    color: green;
+}
+
+/* mouse over  */
+a:hover {
+    color: yellow;
+}
+
+/* selected link */
+a:active {
+    color: blue;
+}
+
+.borderCss {
+    width: 500px;
+    height: 300px;
+    background-color: red;
+    /* border-width: 5px; */
+    border-color: black;
+    /* border-style: solid; */
+    /* border-style: dotted; */
+    /* border-style: dashed; */
+    border-radius: 1cm;
+    /* we can also write in single line */
+    border: 5px dotted black;
+}
+
+ul {
+    list-style: square;
+}
+
+ol {
+    /* list-style: upper-alpha; */
+    list-style: upper-roman;
+}
+
+/* form {
+    background-color: rgb(20, 18, 18);
+    text-align: center;
+    border-radius: 1cm;
+}
+
+
+input {
+    /* its works on four sides */
+    /* padding: 5px; */
+    /* padding-left: 20px; */
+
+/* } */ 
+
+.father{
+    width: 500px;
+    height: 300px;
+    background-color: red;
+    position: relative;
+}
+.son1{
+    width: 100px;
+    height: 60px;
+    background-color: yellow;
+    position: absolute;
+    left: 0;
+}
+.son2{
+    width: 100px;
+    height: 60px;
+    background-color: green;
+    position: absolute;
+    right: 0;
+}
+.son3{
+    width: 100px;
+    height: 60px;
+    background-color: purple;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+.son4{
+    width: 100px;
+    height: 60px;
+    background-color: pink;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
